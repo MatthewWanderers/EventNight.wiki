@@ -1,4 +1,7 @@
-+ Welcome to the EventTonight wiki!
+# Welcome to the EventTonight wiki/proposal!
+
+  [EventTonight Live]() (This link doesn't work yet)
+
   + [MVP List](./MVP-List)
   + [Database Schema](./Database-Schema)
   + [Routes](./Routes)
