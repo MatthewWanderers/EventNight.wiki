@@ -1,6 +1,6 @@
 + Welcome to the EventTonight wiki!
-  + [MVP List](./MVP List)
-  + Database Schema
-  + Routes
-  + Sample State
-  + Component Hierarchy with Wireframes
+  + [MVP List](./MVP-List)
+  + [Database Schema](./Database-Schema)
+  + [Routes](./Routes)
+  + [Sample State](./Sample-State)
+  + [Component Hierarchy with Wireframes](./Component-Hierarchy-with-Wireframes)
