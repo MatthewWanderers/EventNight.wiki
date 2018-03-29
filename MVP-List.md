@@ -1,4 +1,6 @@
-* Events
+* MVP
+  * Events
+
   * Registration / Tickets
 
   * Categories
