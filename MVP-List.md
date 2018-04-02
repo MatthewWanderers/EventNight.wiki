@@ -6,9 +6,10 @@
    * Users can't use certain features without logging in (creating/registering for an event)
 3. Events (04/06/2018, 2 days)
    * Logged in users can create events
+   * Event organizers can edit events
 4. Registration / Tickets  (04/10/2018, 2 days)
    * Event creators can create different types and amounts of tickets
-   * Logged in users can reserve a ticket
+   * Logged in users can reserve a ticket for an event
 5. Categories (04/11/2018, 1 day)
    * Anyone can browse events by category and location
    * SF Location page will have 'Rally' content(images/article event lists)
