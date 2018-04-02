@@ -67,21 +67,21 @@
 | City_name | string | not null |
 | description | string	| not null
 | img_url |	string |	not null
-| rally_id | integer | not null |
 | coordinates | not sure yet| only needed when I get to map bonus feature |
+| header_img_url |	string |
+| body_img_url |	string |
+| footer_img_url |	string |
 | created_at|	datetime |	not null
 | updated_at	 | datetime	 | not null |
 
-## Rally
+## Articles
 
 | column name |	data type |	details |
 | ------------- |:-------------:| -----:  |
 | id	| integer	| not null, primary key
-| header_img_url |	string |	not null
-| body_img_url |	string |	not null
-| footer_img_url |	string |	not null
-
-
+| author_id | integer | not null |
+| location_id | integer | not null |
 | created_at|	datetime |	not null
 | updated_at	 | datetime	 | not null |
+
 
