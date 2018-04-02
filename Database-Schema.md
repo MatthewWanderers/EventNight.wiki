@@ -32,7 +32,13 @@
 | address | string | |
 | start | datetime | not null
 | end | datetime | |
+| total_num_tickets | integer | |
+| total_tickets_sold | integer | |
 | created_at|	datetime |	not null
-| updated_at	 | datetime	 | not null
-author_id references users
-index on author_id
+| updated_at	 | datetime	 | not null |
+
+* organizer_id_id references users
+* index on author_id
+* not including price or ticket types, except as bonus features
+
+##
