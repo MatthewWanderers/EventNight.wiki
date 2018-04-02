@@ -3,7 +3,8 @@
   [EventTonight Live]() (This link doesn't work yet)
 
   + [MVP List](./MVP-List)
-  + [Database Schema](./Database-Schema)
-  + [Routes](./Routes)
-  + [Sample State](./Sample-State)
   + [Component Hierarchy with Wireframes](./Component-Hierarchy-with-Wireframes)
+  + [Sample State](./Sample-State)
+  + [Routes](./Routes)
+  + [Database Schema](./Database-Schema)
+ 
