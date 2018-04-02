@@ -44,14 +44,27 @@ Note: All other components are rendered inside of MainPage. Footer has no state 
 
 #### ToDo: Insert wireframe here after transcribing
 
+## Event Show Page (includes modal to buy tickets/register for events)
+* EventShowContainer + EventShow
+   * Route: /#/events/:EventId
+   * State: event, event[tickets]
 
+## Create Event Page
+* EventFormContainer + EventForm
+   * Route: /#/events/new and /#/events/:eventId/edit
+   * State:errors.eventForm
 
-ChirpShowContainer + ChirpShow
-Route: /#/chirps/:chirpId
-State: chirps[:id], users[:id]
+## View Saved/Past/Upcoming Events
+* Saved/Past/Upcoming Events Containers + EventList, EventColumns
+   * Route: /#/users/:userId
+   * State: events, users
+   * Components:
+      * EventColumnItems,EventListItems
+      * State: chirps[:id], users[:id]
 
-ChirpFormContainer + ChirpForm
-Route: /#/chirps/new and /#/chirps/:chirpId/edit
-State:errors.chirpForm
+## Session
+* SessionFormContainer + SessionForm
+  * Route: /#/login and /#/signup
+  * State: errors.login
 
 
