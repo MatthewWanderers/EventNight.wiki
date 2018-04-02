@@ -3,7 +3,7 @@
 2. New account creation, login, and guest/demo login (04/04/2018, 2 days)
    * Users can sign up, sign in, log out
    * Users can use a demo login to try the site
-   * Users can't use certain features without logging in (creating/registering an event)
+   * Users can't use certain features without logging in (creating/registering for an event)
 3. Events (04/06/2018, 2 days)
    * Logged in users can create events
 4. Registration / Tickets  (04/10/2018, 2 days)
