@@ -22,23 +22,29 @@ Note: All other components are rendered inside of MainPage. Footer has no state 
   * To do once time permits.
 
 ## Browse Events
-* EventIndexContainer + EventIndex
-   * Route: /#/eventIndex/:userLocation
+* EventColumnContainer + EventCOlumn
+   * Route: /#/events/:userLocation
    * State: currentUser[location]
    * Components:
-      * EventIndexItem
+      * EventColumnItem
          * State: currentUser[location][events]
    * Browse by Category splash(No state or props, so not a component)
 
-### ToDo: Insert wireframe here after transcribing
+#### ToDo: Insert wireframe here after transcribing
 
-EventIndexContainer + EventIndex
-Route: /#/users/:userId
-State: chirps, users
-Components:
-ChirpIndexItem
-State: chirps[:id], users[:id]
-(same view as dashboard, but with different chirps from the redux store)
+## Browse Events by Category
+* EventListContainer + EventList
+   * Route: /#/events/:userLocation/:category
+   * State: currentUser[location][category]
+   * Components:
+      * EventListItem
+         * State: currentUser[location][events]
+* Bonus: Map
+* Sort Events takes no state, but gives props to EventListContainer
+
+#### ToDo: Insert wireframe here after transcribing
+
+
 
 ChirpShowContainer + ChirpShow
 Route: /#/chirps/:chirpId
