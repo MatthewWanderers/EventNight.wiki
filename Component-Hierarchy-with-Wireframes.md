@@ -30,7 +30,10 @@ Note: All other components are rendered inside of MainPage. Footer has no state 
          * State: currentUser[location][events]
    * Browse by Category splash(No state or props, so not a component)
 
-#### ToDo: Insert wireframe here after transcribing
+#### Main Page wireframe: 
+![main page wireframe image][logo]
+
+[logo]: https://github.com/MatthewWanderers/EventTonight/blob/master/markdown_files_github/splash_wirefram.png
 
 ## Browse Events by Category
 * EventListContainer + EventList
