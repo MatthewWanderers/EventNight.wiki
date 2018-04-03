@@ -17,6 +17,7 @@
 * PATCH /api/events/:id - edit an event
 * DELETE /api/events/:id - remove an event
 ### Tickets
+* NOTE: if siwtching tickets to separate ticket info table, add get tickets.
 * POST /api/events/:event_id/tickets - register for event in modal
 * DELETE /api/events/:event_id/tickets - unregister for event in modal
 ### Articles
