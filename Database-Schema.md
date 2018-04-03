@@ -28,13 +28,14 @@
 | `organizer_id` | integer |	not null, indexed, foreign key
 | `img_url` |	string |	not null
 | `category_id` | integer | not null
-| `public` | boolean | not null
 | `location_id` | integer | not null |
 | `address` | string | |
 | `start` | datetime | not null
 | `end` | datetime | |
-| `total_num_tickets` | integer | |
-| `total_tickets_sold` | integer | |
+| `total_available_tickets` | integer | |
+| `start_sales` | datetime | not null 
+| `end_sales` | datetime | not null
+| `ticket_desc` | string | |
 | `created_at` |	datetime |	not null
 | `updated_at`	 | datetime	 | not null |
 
@@ -42,6 +43,8 @@
 * index on organizer_id
 * will add coordinates if I get to Map bonus feature
 * not including price or ticket types, except as super-bonus features
+* category_id refers to enum in model.
+* `start_sales` and `end_sales` refer to ticket availability window
 
 ## `tickets` (Event Memberships)
 
@@ -50,8 +53,6 @@
 | `id`	| integer	| not null, primary key
 | `user_id` |	integer	 | not null, indexed, foreign key
 | `event_id` |	integer | not null, indexed, foreign key
-| `start_sales` | datetime | not null 
-| `end_sales` | datetime | not null
 | `created_at` |	datetime |	not null
 | `updated_at` |	datetime |	not null |
 
@@ -59,7 +60,6 @@
 * event_id references events
 * index on [:events_id, :user_id], unique: true
 * index on :user_id, unique: true
-* `start_sales` and `end_sales` refer to ticket availability window
 
 ## `location`
 
@@ -90,10 +90,5 @@
 | `created_at`|	datetime |	not null
 | `updated_at`	 | datetime	 | not null |
 
-## `categories`
-| column name |	data type |	details |
-| ------------- |:-------------:| -----:  |
-| `id`	| integer	| not null, primary key
-| `category_type` | string | not null |
 
 
