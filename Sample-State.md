@@ -1,4 +1,5 @@
 ## Sample State
+```javascript
       {
         entities: {
           events: {
@@ -65,3 +66,4 @@
           }
         }
       }
+```
