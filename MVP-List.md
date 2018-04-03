@@ -9,7 +9,7 @@
    * Event organizers can edit events
    * Users can view event page for other's events
 ### 4. Registration / Tickets  (04/10/2018, 2 days)
-   * Event creators can create different types and amounts of tickets
+   * Event creators can set number of available tickets
    * Logged in users can reserve a ticket(or more than one) for an event
    * Event creator can view total tickets reserved
 ### 5. Categories/Location (04/11/2018, 1 day)
