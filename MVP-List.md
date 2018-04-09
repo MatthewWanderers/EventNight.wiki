@@ -14,7 +14,6 @@
    * Event creator can view total tickets reserved
 ### 5. Categories/Location (04/11/2018, 1 day)
    * Anyone can browse events by category and location
-   * SF Location page will have 'Rally' content(images/article event lists)
    * Each location has a splash page with content(nearby events, image, description, and link to browse by location/categories)
    * Each category will list events in category, likewise for location/category
 ### 6. Bookmark events (04/12/2018, 1 day)
