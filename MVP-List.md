@@ -8,14 +8,14 @@
    * Logged in users can create events
    * Event organizers can edit events
    * Users can view event page for other's events
-### 4. Registration / Tickets  (04/10/2018, 2 days)
+### 4. Categories/Location (04/11/2018, 1 day)
+   * Anyone can browse events by category and location
+   * Each location has a splash page with local events
+   * Each category will list events in r location/category
+### 5. Registration / Tickets  (04/10/2018, 2 days)
    * Event creators can set number of available tickets
    * Logged in users can reserve a ticket(or more than one) for an event
    * Event creator can view total tickets reserved
-### 5. Categories/Location (04/11/2018, 1 day)
-   * Anyone can browse events by category and location
-   * Each location has a splash page with content(nearby events, image, description, and link to browse by location/categories)
-   * Each category will list events in category, likewise for location/category
 ### 6. Bookmark events (04/12/2018, 1 day)
    * Users will be able to see past events, saved events, and upcoming events
    * Users will be able to save events from EventItems and Event show page
