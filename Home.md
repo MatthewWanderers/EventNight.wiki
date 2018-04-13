@@ -1,4 +1,4 @@
-# Welcome to the EventTonight wiki/proposal!
+# Welcome to the EventTonight wiki!
 
   [EventTonight Live](https://eventnight.herokuapp.com/) 
 
