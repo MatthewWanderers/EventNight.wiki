@@ -9,9 +9,9 @@
    * Event organizers can edit events
    * Users can view event page for other's events
 ### 4. Categories/Location (04/11/2018, 1 day)
-   * Anyone can browse events by category and location
+   * Users can browse events by category and location
    * Each location has a splash page with local events
-   * Each category will list events in r location/category
+   * Each category will list events in category
 ### 5. Registration / Tickets  (04/10/2018, 2 days)
    * Event creators can set number of available tickets
    * Logged in users can reserve a ticket(or more than one) for an event
