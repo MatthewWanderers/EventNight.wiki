@@ -28,9 +28,9 @@
 * / - splash page
 * /login
 * /signup
-* /location/:locationId - browse by location
-* location/:locationId/category - browse by category
+* /location/:location - browse by location
+* /category/:category - browse by category
 * /users/account - user account settings
-* /events/create - create a event
+* /events/new - create a event
 * /events/:eventId - event show
 * /events/:eventId/edit - update a event
